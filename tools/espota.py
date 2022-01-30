@@ -37,6 +37,8 @@ import logging
 import hashlib
 import random
 
+import utils.transport
+import utils.session
 # Commands
 FLASH = 0
 SPIFFS = 100
